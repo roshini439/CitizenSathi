@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817890799113",
+    "project_id": "civicapp-bc67b",
+    "storage_bucket": "civicapp-bc67b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817890799113:android:cb946a498616ca365912d8",
+        "android_client_info": {
+          "package_name": "com.v2v.citizensathi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTKH6eJ4eqJBz6Q4EnHkCBJdU__lSBurI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
